@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-01",
+  "date_label": "Martes 01/12/2026",
+  "generated_at": "2026-12-01T16:52:51.058063-05:00",
+  "cutoff": "16:52",
+  "source": "ESPN gratis (sin API key) + revisión manual",
+  "leagues": [
+    {
+      "id": "col",
+      "name": "Primera A",
+      "country": "Colombia",
+      "flag": "🇨🇴",
+      "level": "Máxima"
+    },
+    {
+      "id": "par",
+      "name": "División Profesional",
+      "country": "Paraguay",
+      "flag": "🇵🇾",
+      "level": "Máxima"
+    },
+    {
+      "id": "itb",
+      "name": "Serie B",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Alta"
+    },
+    {
+      "id": "esp2",
+      "name": "Segunda División",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Alta"
+    },
+    {
+      "id": "eng2",
+      "name": "Championship",
+      "country": "Inglaterra",
+      "flag": "🇬🇧",
+      "level": "Alta"
+    },
+    {
+      "id": "ger2",
+      "name": "Bundesliga 2",
+      "country": "Alemania",
+      "flag": "🇩🇪",
+      "level": "Media"
+    },
+    {
+      "id": "ita",
+      "name": "Serie A",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Media"
+    },
+    {
+      "id": "esp",
+      "name": "La Liga",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Media"
+    },
+    {
+      "id": "fra",
+      "name": "Ligue 1",
+      "country": "Francia",
+      "flag": "🇫🇷",
+      "level": "Media"
+    },
+    {
+      "id": "usa",
+      "name": "MLS",
+      "country": "Estados Unidos",
+      "flag": "🇺🇸",
+      "level": "Media"
+    }
+  ],
+  "matches": [
+    {
+      "league": "col",
+      "fixture_id": "401936053",
+      "kickoff": "2026-12-01T18:20:00-05:00",
+      "time": "18:20",
+      "home": "Atlético Bucaramanga",
+      "away": "Deportivo Cali",
+      "status": "rejected",
+      "score": 3,
+      "odds": [
+        [
+          "DraftKings",
+          3.2
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "3° y 1°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "2 vs 2"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "1/1 = 100%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "0/1 = 0%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.67 y 1.67 (prom. 2.67)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "4 empates en 5"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 18 y 13 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "3° y 1° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (3/8). Atlético Bucaramanga 3° (2 pts) y Deportivo Cali 1° (2 pts). Empates 100% casa / 0% fuera. Goles 2.67. H2H 4/5.",
+      "alerts": "No cumple: Zona media (6-15), Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Ajuste potencial -2: local en zona de descenso; revisar simetría. Ajuste potencial -1: pocos partidos jugados; tabla poco confiable."
+    },
+    {
+      "league": "col",
+      "fixture_id": "401936046",
+      "kickoff": "2026-12-01T20:30:00-05:00",
+      "time": "20:30",
+      "home": "América de Cali",
+      "away": "Millonarios",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          2.9
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "4° y 2°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "5 vs 5"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "0/1 = 0%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "1/1 = 100%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.33 y 1.67 (prom. 2.00)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "3 empates en 5"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 20 y 13 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "4° y 2° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). América de Cali 4° (5 pts) y Millonarios 2° (5 pts). Empates 0% casa / 100% fuera. Goles 2.00. H2H 3/5.",
+      "alerts": "No cumple: Zona media (6-15), Empates del local en casa ≥ 25%, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Ajuste potencial -2: local en zona de descenso; revisar simetría. Ajuste potencial -1: pocos partidos jugados; tabla poco confiable."
+    }
+  ],
+  "warnings": []
+}
