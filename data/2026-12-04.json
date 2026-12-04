@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-04",
+  "date_label": "Viernes 04/12/2026",
+  "generated_at": "2026-12-04T00:51:01.993635-05:00",
+  "cutoff": "00:51",
+  "source": "ESPN gratis (sin API key) + revisión manual",
+  "leagues": [
+    {
+      "id": "col",
+      "name": "Primera A",
+      "country": "Colombia",
+      "flag": "🇨🇴",
+      "level": "Máxima"
+    },
+    {
+      "id": "par",
+      "name": "División Profesional",
+      "country": "Paraguay",
+      "flag": "🇵🇾",
+      "level": "Máxima"
+    },
+    {
+      "id": "itb",
+      "name": "Serie B",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Alta"
+    },
+    {
+      "id": "esp2",
+      "name": "Segunda División",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Alta"
+    },
+    {
+      "id": "eng2",
+      "name": "Championship",
+      "country": "Inglaterra",
+      "flag": "🇬🇧",
+      "level": "Alta"
+    },
+    {
+      "id": "ger2",
+      "name": "Bundesliga 2",
+      "country": "Alemania",
+      "flag": "🇩🇪",
+      "level": "Media"
+    },
+    {
+      "id": "ita",
+      "name": "Serie A",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Media"
+    },
+    {
+      "id": "esp",
+      "name": "La Liga",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Media"
+    },
+    {
+      "id": "fra",
+      "name": "Ligue 1",
+      "country": "Francia",
+      "flag": "🇫🇷",
+      "level": "Media"
+    },
+    {
+      "id": "usa",
+      "name": "MLS",
+      "country": "Estados Unidos",
+      "flag": "🇺🇸",
+      "level": "Media"
+    }
+  ],
+  "matches": [
+    {
+      "league": "par",
+      "fixture_id": "401888552",
+      "kickoff": "2026-12-04T15:30:00-05:00",
+      "time": "15:30",
+      "home": "Club Olimpia",
+      "away": "Sportivo San Lorenzo",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          6.5
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 6.50 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "par",
+      "fixture_id": "401888550",
+      "kickoff": "2026-12-04T18:00:00-05:00",
+      "time": "18:00",
+      "home": "Guaraní",
+      "away": "Sportivo Trinidense",
+      "status": "candidate",
+      "score": 6,
+      "odds": [
+        [
+          "DraftKings",
+          3.1
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "4° y 5°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "35 vs 34"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "3/10 = 30%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/10 = 30%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.10 y 2.62 (prom. 2.36)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "4 empates en 5"
+        ],
+        [
+          null,
+          "Sin goleador en forma (≥ 8 goles)",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "4° y 5°"
+        ]
+      ],
+      "note": "Guaraní 4° (35 pts) y Sportivo Trinidense 5° (34 pts). Empates 30% casa / 30% fuera. Goles 2.36. H2H 4/5.",
+      "alerts": "No cumple: Zona media (6-15). Sin verificar: Sin goleador en forma (≥ 8 goles)."
+    },
+    {
+      "league": "itb",
+      "fixture_id": "401899511",
+      "kickoff": "2026-12-04T14:30:00-05:00",
+      "time": "14:30",
+      "home": "Pisa",
+      "away": "Sampdoria",
+      "status": "rejected",
+      "score": 6,
+      "odds": [
+        [
+          "DraftKings",
+          3.6
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "7° y 13°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "20 vs 17"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "3/7 = 43%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "2/8 = 25%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.93 y 2.79 (prom. 2.86)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 5 y 4 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "7° y 13°"
+        ]
+      ],
+      "note": "Cuota 3.60 fuera de 2.60–3.40. Pisa 7° (20 pts) y Sampdoria 13° (17 pts). Empates 43% casa / 25% fuera. Goles 2.86. H2H sin dato.",
+      "alerts": "No cumple: Promedio de goles ≤ 2.5. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880116",
+      "kickoff": "2026-12-04T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Sheffield United",
+      "away": "West Ham United",
+      "status": "rejected",
+      "score": 6,
+      "odds": [
+        [
+          "DraftKings",
+          3.45
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "11° y 10°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "27 vs 27"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "3/9 = 33%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "4/9 = 44%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.67 y 3.56 (prom. 3.11)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 6 y 7 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "11° y 10°"
+        ]
+      ],
+      "note": "Cuota 3.45 fuera de 2.60–3.40. Sheffield United 11° (27 pts) y West Ham United 10° (27 pts). Empates 33% casa / 44% fuera. Goles 3.11. H2H sin dato.",
+      "alerts": "No cumple: Promedio de goles ≤ 2.5. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "ger2",
+      "fixture_id": "401885031",
+      "kickoff": "2026-12-04T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.85
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.85 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ger2",
+      "fixture_id": "401885030",
+      "kickoff": "2026-12-04T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Energie Cottbus",
+      "away": "VfL Osnabruck",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.5
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "18° y 14°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "11 vs 12"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "2/6 = 33%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "2/6 = 33%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.46 y 2.54 (prom. 3.00)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 5 y 4 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "18° y 14° · descenso"
+        ]
+      ],
+      "note": "Cuota 3.50 fuera de 2.60–3.40. Score 4/8. Energie Cottbus 18° (11 pts) y VfL Osnabruck 14° (12 pts). Empates 33% casa / 33% fuera. Goles 3.00. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Promedio de goles ≤ 2.5, Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5. Ajuste potencial -2: local en zona de descenso; revisar simetría."
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401874984",
+      "kickoff": "2026-12-04T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Bologna",
+      "away": "AS Roma",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.75
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.75 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882786",
+      "kickoff": "2026-12-04T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "status": "candidate",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          3.4
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "9° y 11°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "19 vs 16"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/7 = 14%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/7 = 14%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.79 y 2.00 (prom. 2.39)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "0 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 6 y 7 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "9° y 11°"
+        ]
+      ],
+      "note": "Alavés 9° (19 pts) y Espanyol 11° (16 pts). Empates 14% casa / 14% fuera. Goles 2.39. H2H 0/4.",
+      "alerts": "No cumple: Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876378",
+      "kickoff": "2026-12-04T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          5.25
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 5.25 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    }
+  ],
+  "warnings": []
+}
