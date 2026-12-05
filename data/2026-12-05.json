@@ -1,0 +1,1482 @@
+{
+  "date": "2026-12-05",
+  "date_label": "Sábado 05/12/2026",
+  "generated_at": "2026-12-05T07:01:19.450375-05:00",
+  "cutoff": "07:01",
+  "source": "ESPN gratis (sin API key) + revisión manual",
+  "leagues": [
+    {
+      "id": "col",
+      "name": "Primera A",
+      "country": "Colombia",
+      "flag": "🇨🇴",
+      "level": "Máxima"
+    },
+    {
+      "id": "par",
+      "name": "División Profesional",
+      "country": "Paraguay",
+      "flag": "🇵🇾",
+      "level": "Máxima"
+    },
+    {
+      "id": "itb",
+      "name": "Serie B",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Alta"
+    },
+    {
+      "id": "esp2",
+      "name": "Segunda División",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Alta"
+    },
+    {
+      "id": "eng2",
+      "name": "Championship",
+      "country": "Inglaterra",
+      "flag": "🇬🇧",
+      "level": "Alta"
+    },
+    {
+      "id": "ger2",
+      "name": "Bundesliga 2",
+      "country": "Alemania",
+      "flag": "🇩🇪",
+      "level": "Media"
+    },
+    {
+      "id": "ita",
+      "name": "Serie A",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Media"
+    },
+    {
+      "id": "esp",
+      "name": "La Liga",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Media"
+    },
+    {
+      "id": "fra",
+      "name": "Ligue 1",
+      "country": "Francia",
+      "flag": "🇫🇷",
+      "level": "Media"
+    },
+    {
+      "id": "usa",
+      "name": "MLS",
+      "country": "Estados Unidos",
+      "flag": "🇺🇸",
+      "level": "Media"
+    }
+  ],
+  "matches": [
+    {
+      "league": "col",
+      "fixture_id": "401937616",
+      "kickoff": "2026-12-05T19:00:00-05:00",
+      "time": "19:00",
+      "home": "Atlético Bucaramanga",
+      "away": "Millonarios",
+      "status": "rejected",
+      "score": 3,
+      "odds": [
+        [
+          "DraftKings",
+          3.1
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "3° y 2°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "5 vs 8"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "1/2 = 50%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "1/2 = 50%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "4.00 y 1.50 (prom. 2.75)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "1 empates en 5"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 18 y 13 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "3° y 2° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (3/8). Atlético Bucaramanga 3° (5 pts) y Millonarios 2° (8 pts). Empates 50% casa / 50% fuera. Goles 2.75. H2H 1/5.",
+      "alerts": "No cumple: Zona media (6-15), Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Ajuste potencial -2: local en zona de descenso; revisar simetría. Ajuste potencial -1: pocos partidos jugados; tabla poco confiable."
+    },
+    {
+      "league": "col",
+      "fixture_id": "401937615",
+      "kickoff": "2026-12-05T19:00:00-05:00",
+      "time": "19:00",
+      "home": "Deportivo Cali",
+      "away": "América de Cali",
+      "status": "candidate",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          2.95
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "1° y 4°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "2 vs 5"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "2/2 = 100%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "2/2 = 100%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.50 y 2.00 (prom. 2.25)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "2 empates en 5"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 13 y 20 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "1° y 4° · descenso"
+        ]
+      ],
+      "note": "Deportivo Cali 1° (2 pts) y América de Cali 4° (5 pts). Empates 100% casa / 100% fuera. Goles 2.25. H2H 2/5.",
+      "alerts": "No cumple: Zona media (6-15), Sin goleador en forma (≥ 8 goles), Sin presión extrema. Ajuste potencial -1: pocos partidos jugados; tabla poco confiable."
+    },
+    {
+      "league": "par",
+      "fixture_id": "401888554",
+      "kickoff": "2026-12-05T16:00:00-05:00",
+      "time": "16:00",
+      "home": "2 de Mayo",
+      "away": "Nacional Asunción",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.35
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "6° y 3°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "31 vs 38"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "5/10 = 50%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/10 = 30%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.14 y 2.19 (prom. 2.17)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "2 empates en 5"
+        ],
+        [
+          null,
+          "Sin goleador en forma (≥ 8 goles)",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "6° y 3° · título"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). 2 de Mayo 6° (31 pts) y Nacional Asunción 3° (38 pts). Empates 50% casa / 30% fuera. Goles 2.17. H2H 2/5.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Sin presión extrema. Sin verificar: Sin goleador en forma (≥ 8 goles)."
+    },
+    {
+      "league": "par",
+      "fixture_id": "401888553",
+      "kickoff": "2026-12-05T16:00:00-05:00",
+      "time": "16:00",
+      "home": "Sportivo Ameliano",
+      "away": "Libertad",
+      "status": "rejected",
+      "score": 0,
+      "odds": [
+        [
+          "DraftKings",
+          3.15
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "9° y 2°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "22 vs 39"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "2/10 = 20%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/10 = 10%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.52 y 2.62 (prom. 2.57)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "1 empates en 5"
+        ],
+        [
+          null,
+          "Sin goleador en forma (≥ 8 goles)",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "9° y 2° · título"
+        ]
+      ],
+      "note": "No alcanza 5/8 (0/8). Sportivo Ameliano 9° (22 pts) y Libertad 2° (39 pts). Empates 20% casa / 10% fuera. Goles 2.57. H2H 1/5.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin presión extrema. Sin verificar: Sin goleador en forma (≥ 8 goles)."
+    },
+    {
+      "league": "itb",
+      "fixture_id": "401899518",
+      "kickoff": "2026-12-05T09:00:00-05:00",
+      "time": "09:00",
+      "home": "Cesena",
+      "away": "Carrarese",
+      "status": "candidate",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          3.05
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "7° y 9°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "22 vs 19"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "4/7 = 57%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/6 = 17%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.57 y 2.07 (prom. 2.32)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "1 empates en 4"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 12 y 4 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "7° y 9°"
+        ]
+      ],
+      "note": "Cesena 7° (22 pts) y Carrarese 9° (19 pts). Empates 57% casa / 17% fuera. Goles 2.32. H2H 1/4.",
+      "alerts": "No cumple: Empates del visitante fuera ≥ 25%, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles)."
+    },
+    {
+      "league": "itb",
+      "fixture_id": "401899514",
+      "kickoff": "2026-12-05T09:00:00-05:00",
+      "time": "09:00",
+      "home": "Mantova",
+      "away": "Ascoli",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.75
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.75 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "itb",
+      "fixture_id": "401899513",
+      "kickoff": "2026-12-05T09:00:00-05:00",
+      "time": "09:00",
+      "home": "Modena",
+      "away": "Arezzo",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          5.0
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 5.00 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "itb",
+      "fixture_id": "401899512",
+      "kickoff": "2026-12-05T11:15:00-05:00",
+      "time": "11:15",
+      "home": "Padova",
+      "away": "Vicenza",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.3
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "14° y 19°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "16 vs 11"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "2/7 = 29%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/7 = 43%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.36 y 3.21 (prom. 2.79)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 3 y 3 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "14° y 19° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). Padova 14° (16 pts) y Vicenza 19° (11 pts). Empates 29% casa / 43% fuera. Goles 2.79. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Promedio de goles ≤ 2.5, Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "itb",
+      "fixture_id": "401899515",
+      "kickoff": "2026-12-05T13:30:00-05:00",
+      "time": "13:30",
+      "home": "Juve Stabia",
+      "away": "Benevento",
+      "status": "rejected",
+      "score": 0,
+      "odds": [
+        [
+          "DraftKings",
+          3.3
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "18° y 8°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "12 vs 19"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/6 = 17%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "0/6 = 0%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.36 y 2.71 (prom. 2.54)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 8 y 5 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "18° y 8° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (0/8). Juve Stabia 18° (12 pts) y Benevento 8° (19 pts). Empates 17% casa / 0% fuera. Goles 2.54. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5. Ajuste potencial -2: local en zona de descenso; revisar simetría."
+    },
+    {
+      "league": "esp2",
+      "fixture_id": "401883096",
+      "kickoff": "2026-12-05T08:00:00-05:00",
+      "time": "08:00",
+      "home": "Real Sociedad II",
+      "away": "Leganés",
+      "status": "rejected",
+      "score": 3,
+      "odds": [
+        [
+          "DraftKings",
+          3.45
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "20° y 16°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "13 vs 19"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "2/8 = 25%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "2/8 = 25%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.00 y 2.62 (prom. 2.81)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 3 y 4 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "20° y 16° · descenso"
+        ]
+      ],
+      "note": "Cuota 3.45 fuera de 2.60–3.40. Score 3/8. Real Sociedad II 20° (13 pts) y Leganés 16° (19 pts). Empates 25% casa / 25% fuera. Goles 2.81. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Promedio de goles ≤ 2.5, Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5. Ajuste potencial -2: local en zona de descenso; revisar simetría."
+    },
+    {
+      "league": "esp2",
+      "fixture_id": "401882291",
+      "kickoff": "2026-12-05T10:15:00-05:00",
+      "time": "10:15",
+      "home": "CD Sabadell",
+      "away": "Eibar",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.05
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "13° y 5°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "20 vs 27"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "4/7 = 57%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "0/7 = 0%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "1.69 y 2.87 (prom. 2.28)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 0 y 5 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "13° y 5°"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). CD Sabadell 13° (20 pts) y Eibar 5° (27 pts). Empates 57% casa / 0% fuera. Goles 2.28. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del visitante fuera ≥ 25%. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "esp2",
+      "fixture_id": "401882294",
+      "kickoff": "2026-12-05T12:30:00-05:00",
+      "time": "12:30",
+      "home": "FC Andorra",
+      "away": "Real Oviedo",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.7
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.70 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "esp2",
+      "fixture_id": "401883095",
+      "kickoff": "2026-12-05T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Tenerife",
+      "away": "Eldense",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.05
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "15° y 14°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "19 vs 20"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "4/8 = 50%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "0/8 = 0%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.53 y 2.56 (prom. 2.55)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 8 y 3 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "15° y 14°"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). Tenerife 15° (19 pts) y Eldense 14° (20 pts). Empates 50% casa / 0% fuera. Goles 2.55. H2H sin dato.",
+      "alerts": "No cumple: Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles). Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880124",
+      "kickoff": "2026-12-05T07:30:00-05:00",
+      "time": "07:30",
+      "home": "Bolton Wanderers",
+      "away": "Blackburn Rovers",
+      "status": "rejected",
+      "score": 3,
+      "odds": [
+        [
+          "DraftKings",
+          3.6
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "15° y 11°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "21 vs 28"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/9 = 11%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "4/9 = 44%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.39 y 2.83 (prom. 3.11)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 7 y 11 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "15° y 11°"
+        ]
+      ],
+      "note": "Cuota 3.60 fuera de 2.60–3.40. Score 3/8. Bolton Wanderers 15° (21 pts) y Blackburn Rovers 11° (28 pts). Empates 11% casa / 44% fuera. Goles 3.11. H2H sin dato.",
+      "alerts": "No cumple: Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles). Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880123",
+      "kickoff": "2026-12-05T07:30:00-05:00",
+      "time": "07:30",
+      "home": "Bristol City",
+      "away": "Swansea City",
+      "status": "rejected",
+      "score": 2,
+      "odds": [
+        [
+          "DraftKings",
+          3.5
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "17° y 7°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "19 vs 30"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/9 = 11%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "0/9 = 0%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.50 y 2.78 (prom. 2.64)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "1 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 5 y 5 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "17° y 7°"
+        ]
+      ],
+      "note": "Cuota 3.50 fuera de 2.60–3.40. Score 2/8. Bristol City 17° (19 pts) y Swansea City 7° (30 pts). Empates 11% casa / 0% fuera. Goles 2.64. H2H 1/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880119",
+      "kickoff": "2026-12-05T07:30:00-05:00",
+      "time": "07:30",
+      "home": "Middlesbrough",
+      "away": "Derby County",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          6.5
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 6.50 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880114",
+      "kickoff": "2026-12-05T07:30:00-05:00",
+      "time": "07:30",
+      "home": "Watford",
+      "away": "Millwall",
+      "status": "rejected",
+      "score": 3,
+      "odds": [
+        [
+          "DraftKings",
+          3.5
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "20° y 18°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "16 vs 18"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "2/9 = 22%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/9 = 11%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.28 y 3.06 (prom. 2.67)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "0 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 0 y 4 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "20° y 18°"
+        ]
+      ],
+      "note": "Cuota 3.50 fuera de 2.60–3.40. Score 3/8. Watford 20° (16 pts) y Millwall 18° (18 pts). Empates 22% casa / 11% fuera. Goles 2.67. H2H 0/4.",
+      "alerts": "No cumple: Zona media (6-15), Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880121",
+      "kickoff": "2026-12-05T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Cardiff City",
+      "away": "Lincoln City",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.3
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.30 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880120",
+      "kickoff": "2026-12-05T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Charlton Athletic",
+      "away": "Birmingham City",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.7
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.70 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880118",
+      "kickoff": "2026-12-05T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Norwich City",
+      "away": "Wrexham",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.9
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.90 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880117",
+      "kickoff": "2026-12-05T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Portsmouth",
+      "away": "West Bromwich Albion",
+      "status": "rejected",
+      "score": 2,
+      "odds": [
+        [
+          "DraftKings",
+          3.35
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "13° y 3°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "26 vs 35"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/9 = 11%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "2/9 = 22%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.33 y 2.61 (prom. 2.47)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "1 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 4 y 7 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "13° y 3° · título"
+        ]
+      ],
+      "note": "No alcanza 5/8 (2/8). Portsmouth 13° (26 pts) y West Bromwich Albion 3° (35 pts). Empates 11% casa / 22% fuera. Goles 2.47. H2H 1/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, H2H: ≥ 2 empates últimos 5, Sin presión extrema."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880115",
+      "kickoff": "2026-12-05T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Stoke City",
+      "away": "Queens Park Rangers",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.0
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "4° y 8°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "35 vs 29"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/9 = 11%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "4/9 = 44%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.61 y 2.61 (prom. 2.61)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "2 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 5 y 5 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "4° y 8°"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). Stoke City 4° (35 pts) y Queens Park Rangers 8° (29 pts). Empates 11% casa / 44% fuera. Goles 2.61. H2H 2/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Promedio de goles ≤ 2.5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880113",
+      "kickoff": "2026-12-05T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Wolverhampton Wanderers",
+      "away": "Southampton",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.1
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.10 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ger2",
+      "fixture_id": "401885036",
+      "kickoff": "2026-12-05T14:30:00-05:00",
+      "time": "14:30",
+      "home": "Hannover 96",
+      "away": "Hertha Berlin",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.7
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.70 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401874975",
+      "kickoff": "2026-12-05T09:00:00-05:00",
+      "time": "09:00",
+      "home": "Monza",
+      "away": "Como",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.5
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.50 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401875023",
+      "kickoff": "2026-12-05T12:00:00-05:00",
+      "time": "12:00",
+      "home": "Frosinone",
+      "away": "Internazionale",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.8
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.80 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401874788",
+      "kickoff": "2026-12-05T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Napoli",
+      "away": "Lecce",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          5.25
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 5.25 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882780",
+      "kickoff": "2026-12-05T08:00:00-05:00",
+      "time": "08:00",
+      "home": "Racing Santander",
+      "away": "Deportivo",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.65
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.65 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882779",
+      "kickoff": "2026-12-05T10:15:00-05:00",
+      "time": "10:15",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.85
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.85 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882777",
+      "kickoff": "2026-12-05T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.0
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.00 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882783",
+      "kickoff": "2026-12-05T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          7.5
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 7.50 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876384",
+      "kickoff": "2026-12-05T11:15:00-05:00",
+      "time": "11:15",
+      "home": "Lille",
+      "away": "AJ Auxerre",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.7
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.70 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876382",
+      "kickoff": "2026-12-05T14:45:00-05:00",
+      "time": "14:45",
+      "home": "AS Monaco",
+      "away": "Angers",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          6.0
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 6.00 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876385",
+      "kickoff": "2026-12-05T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Lens",
+      "away": "Le Havre AC",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          5.5
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 5.50 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876381",
+      "kickoff": "2026-12-05T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Paris",
+      "away": "Le Mans",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.7
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.70 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876379",
+      "kickoff": "2026-12-05T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "status": "rejected",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          3.45
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "14° y 12°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "13 vs 16"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/5 = 20%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "2/6 = 33%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.75 y 1.75 (prom. 2.75)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 4 y 2 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "14° y 12°"
+        ]
+      ],
+      "note": "Cuota 3.45 fuera de 2.60–3.40. Strasbourg 14° (13 pts) y Lorient 12° (16 pts). Empates 20% casa / 33% fuera. Goles 2.75. H2H sin dato.",
+      "alerts": "No cumple: Empates del local en casa ≥ 25%, Promedio de goles ≤ 2.5. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "usa",
+      "fixture_id": "401937601",
+      "kickoff": "2026-12-05T19:30:00-05:00",
+      "time": "19:30",
+      "home": "New England Revolution",
+      "away": "Columbus Crew",
+      "status": "rejected",
+      "score": 0,
+      "odds": [
+        [
+          "DraftKings",
+          3.2
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "3° y 2°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "58 vs 47"
+        ],
+        [
+          null,
+          "Empates del local en casa ≥ 25%",
+          "sin dato"
+        ],
+        [
+          null,
+          "Empates del visitante fuera ≥ 25%",
+          "sin dato"
+        ],
+        [
+          null,
+          "Promedio de goles ≤ 2.5",
+          "sin dato"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "0 empates en 5"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 13 y 0 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "3° y 2° · título"
+        ]
+      ],
+      "note": "No alcanza 5/8 (0/8). New England Revolution 3° (58 pts) y Columbus Crew 2° (47 pts). Empates sin dato casa / sin dato fuera. Goles sin dato. H2H 0/5.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Sin verificar: Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5. Ajuste potencial -1: pocos partidos jugados; tabla poco confiable."
+    }
+  ],
+  "warnings": []
+}
