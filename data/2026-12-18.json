@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-18",
+  "date_label": "Viernes 18/12/2026",
+  "generated_at": "2026-12-18T06:07:18.883697-05:00",
+  "cutoff": "06:07",
+  "source": "ESPN gratis (sin API key) + revisión manual",
+  "leagues": [
+    {
+      "id": "col",
+      "name": "Primera A",
+      "country": "Colombia",
+      "flag": "🇨🇴",
+      "level": "Máxima"
+    },
+    {
+      "id": "par",
+      "name": "División Profesional",
+      "country": "Paraguay",
+      "flag": "🇵🇾",
+      "level": "Máxima"
+    },
+    {
+      "id": "itb",
+      "name": "Serie B",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Alta"
+    },
+    {
+      "id": "esp2",
+      "name": "Segunda División",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Alta"
+    },
+    {
+      "id": "eng2",
+      "name": "Championship",
+      "country": "Inglaterra",
+      "flag": "🇬🇧",
+      "level": "Alta"
+    },
+    {
+      "id": "ger2",
+      "name": "Bundesliga 2",
+      "country": "Alemania",
+      "flag": "🇩🇪",
+      "level": "Media"
+    },
+    {
+      "id": "ita",
+      "name": "Serie A",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Media"
+    },
+    {
+      "id": "esp",
+      "name": "La Liga",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Media"
+    },
+    {
+      "id": "fra",
+      "name": "Ligue 1",
+      "country": "Francia",
+      "flag": "🇫🇷",
+      "level": "Media"
+    },
+    {
+      "id": "usa",
+      "name": "MLS",
+      "country": "Estados Unidos",
+      "flag": "🇺🇸",
+      "level": "Media"
+    }
+  ],
+  "matches": [
+    {
+      "league": "itb",
+      "fixture_id": "401899484",
+      "kickoff": "2026-12-18T14:30:00-05:00",
+      "time": "14:30",
+      "home": "Hellas Verona",
+      "away": "Cremonese",
+      "status": "rejected",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          3.45
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "12° y 13°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "21 vs 21"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "3/9 = 33%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/9 = 33%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.76 y 2.41 (prom. 2.59)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 11 y 9 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "12° y 13°"
+        ]
+      ],
+      "note": "Cuota 3.45 fuera de 2.60–3.40. Hellas Verona 12° (21 pts) y Cremonese 13° (21 pts). Empates 33% casa / 33% fuera. Goles 2.59. H2H sin dato.",
+      "alerts": "No cumple: Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles). Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880078",
+      "kickoff": "2026-12-18T15:00:00-05:00",
+      "time": "15:00",
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
+      "status": "candidate",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          3.4
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "4° y 8°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "39 vs 32"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "4/10 = 40%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "4/10 = 40%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.48 y 2.71 (prom. 2.60)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "3 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 7 y 7 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "4° y 8°"
+        ]
+      ],
+      "note": "West Bromwich Albion 4° (39 pts) y Sheffield United 8° (32 pts). Empates 40% casa / 40% fuera. Goles 2.60. H2H 3/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Promedio de goles ≤ 2.5."
+    },
+    {
+      "league": "ger2",
+      "fixture_id": "401885015",
+      "kickoff": "2026-12-18T12:30:00-05:00",
+      "time": "12:30",
+      "home": "1. FC Nürnberg",
+      "away": "VfL Osnabruck",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.8
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.80 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ger2",
+      "fixture_id": "401885012",
+      "kickoff": "2026-12-18T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.0
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.00 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401875016",
+      "kickoff": "2026-12-18T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.8
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.80 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401874996",
+      "kickoff": "2026-12-18T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          5.5
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 5.50 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "usa",
+      "fixture_id": "401938809",
+      "kickoff": "2026-12-18T21:00:00-05:00",
+      "time": "21:00",
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.3
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.30 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    }
+  ],
+  "warnings": []
+}
