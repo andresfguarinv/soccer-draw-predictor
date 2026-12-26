@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-26",
+  "date_label": "Sábado 26/12/2026",
+  "generated_at": "2026-12-26T06:34:12.639722-05:00",
+  "cutoff": "06:34",
+  "source": "ESPN gratis (sin API key) + revisión manual",
+  "leagues": [
+    {
+      "id": "col",
+      "name": "Primera A",
+      "country": "Colombia",
+      "flag": "🇨🇴",
+      "level": "Máxima"
+    },
+    {
+      "id": "par",
+      "name": "División Profesional",
+      "country": "Paraguay",
+      "flag": "🇵🇾",
+      "level": "Máxima"
+    },
+    {
+      "id": "itb",
+      "name": "Serie B",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Alta"
+    },
+    {
+      "id": "esp2",
+      "name": "Segunda División",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Alta"
+    },
+    {
+      "id": "eng2",
+      "name": "Championship",
+      "country": "Inglaterra",
+      "flag": "🇬🇧",
+      "level": "Alta"
+    },
+    {
+      "id": "ger2",
+      "name": "Bundesliga 2",
+      "country": "Alemania",
+      "flag": "🇩🇪",
+      "level": "Media"
+    },
+    {
+      "id": "ita",
+      "name": "Serie A",
+      "country": "Italia",
+      "flag": "🇮🇹",
+      "level": "Media"
+    },
+    {
+      "id": "esp",
+      "name": "La Liga",
+      "country": "España",
+      "flag": "🇪🇸",
+      "level": "Media"
+    },
+    {
+      "id": "fra",
+      "name": "Ligue 1",
+      "country": "Francia",
+      "flag": "🇫🇷",
+      "level": "Media"
+    },
+    {
+      "id": "usa",
+      "name": "MLS",
+      "country": "Estados Unidos",
+      "flag": "🇺🇸",
+      "level": "Media"
+    }
+  ],
+  "matches": [
+    {
+      "league": "itb",
+      "fixture_id": "401899478",
+      "kickoff": "2026-12-26T11:15:00-05:00",
+      "time": "11:15",
+      "home": "US Avellino",
+      "away": "Juve Stabia",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.75
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.75 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880075",
+      "kickoff": "2026-12-26T07:30:00-05:00",
+      "time": "07:30",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.65
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.65 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401879681",
+      "kickoff": "2026-12-26T07:30:00-05:00",
+      "time": "07:30",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "status": "rejected",
+      "score": 2,
+      "odds": [
+        [
+          "DraftKings",
+          3.6
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "10° y 1°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "32 vs 45"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "4/11 = 36%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/11 = 27%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.68 y 2.95 (prom. 2.82)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "0 empates en 4"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 7 y 16 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "10° y 1° · título"
+        ]
+      ],
+      "note": "Cuota 3.60 fuera de 2.60–3.40. Score 2/8. Sheffield United 10° (32 pts) y Middlesbrough 1° (45 pts). Empates 36% casa / 27% fuera. Goles 2.82. H2H 0/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles), Sin presión extrema."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880076",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Blackburn Rovers",
+      "away": "Birmingham City",
+      "status": "rejected",
+      "score": 1,
+      "odds": [
+        [
+          "DraftKings",
+          3.55
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "15° y 5°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "29 vs 36"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/11 = 9%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/11 = 9%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.95 y 2.86 (prom. 2.91)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 11 y 9 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "15° y 5°"
+        ]
+      ],
+      "note": "Cuota 3.55 fuera de 2.60–3.40. Score 1/8. Blackburn Rovers 15° (29 pts) y Birmingham City 5° (36 pts). Empates 9% casa / 9% fuera. Goles 2.91. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles). Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880074",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.0
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.00 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880073",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.85
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.85 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880072",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "status": "rejected",
+      "score": 2,
+      "odds": [
+        [
+          "DraftKings",
+          3.3
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "19° y 3°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "21 vs 42"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "4/11 = 36%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "2/11 = 18%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.68 y 2.45 (prom. 2.57)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 7 y 7 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "19° y 3° · título"
+        ]
+      ],
+      "note": "No alcanza 5/8 (2/8). Lincoln City 19° (21 pts) y West Bromwich Albion 3° (42 pts). Empates 36% casa / 18% fuera. Goles 2.57. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880071",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "status": "rejected",
+      "score": 5,
+      "odds": [
+        [
+          "DraftKings",
+          3.55
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "14° y 20°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "29 vs 20"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/11 = 9%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/11 = 27%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.14 y 2.73 (prom. 2.43)"
+        ],
+        [
+          true,
+          "H2H: ≥ 2 empates últimos 5",
+          "2 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 4 y 4 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "14° y 20°"
+        ]
+      ],
+      "note": "Cuota 3.55 fuera de 2.60–3.40. Portsmouth 14° (29 pts) y Watford 20° (20 pts). Empates 9% casa / 27% fuera. Goles 2.43. H2H 2/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880070",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "status": "rejected",
+      "score": 3,
+      "odds": [
+        [
+          "DraftKings",
+          3.25
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "24° y 21°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "15 vs 19"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "2/11 = 18%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "3/11 = 27%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.73 y 2.59 (prom. 2.66)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "1 empates en 4"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 4 y 5 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "24° y 21° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (3/8). Preston North End 24° (15 pts) y Derby County 21° (19 pts). Empates 18% casa / 27% fuera. Goles 2.66. H2H 1/4.",
+      "alerts": "No cumple: Zona media (6-15), Empates del local en casa ≥ 25%, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin presión extrema. Ajuste potencial -2: local en zona de descenso; revisar simetría."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401880069",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Queens Park Rangers",
+      "away": "Bristol City",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.1
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.10 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401879680",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.05
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "4° y 12°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "42 vs 32"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/11 = 9%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "5/11 = 45%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.59 y 2.27 (prom. 2.43)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 5 y 6 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "4° y 12°"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). Stoke City 4° (42 pts) y Wrexham 12° (32 pts). Empates 9% casa / 45% fuera. Goles 2.43. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401879679",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.0
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.00 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "eng2",
+      "fixture_id": "401879678",
+      "kickoff": "2026-12-26T10:00:00-05:00",
+      "time": "10:00",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          4.4
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 4.40 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    }
+  ],
+  "warnings": []
+}
