@@ -212,10 +212,10 @@
 
 <script id="daily-data" type="application/json">
 {
-  "date": "2027-01-01",
-  "date_label": "Viernes 01/01/2027",
-  "generated_at": "2027-01-01T08:30:45.580706-05:00",
-  "cutoff": "08:30",
+  "date": "2027-01-02",
+  "date_label": "Sábado 02/01/2027",
+  "generated_at": "2027-01-02T07:02:51.433290-05:00",
+  "cutoff": "07:02",
   "source": "ESPN gratis (sin API key) + revisión manual",
   "leagues": [
     {
@@ -291,31 +291,12 @@
   ],
   "matches": [
     {
-      "league": "eng2",
-      "fixture_id": "401879665",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Birmingham City",
-      "away": "Portsmouth",
-      "status": "rejected",
-      "score": null,
-      "odds": [
-        [
-          "DraftKings",
-          3.8
-        ]
-      ],
-      "criteria": [],
-      "note": "Cuota 3.80 fuera de 2.60–3.40; no se analiza.",
-      "alerts": ""
-    },
-    {
-      "league": "eng2",
-      "fixture_id": "401879664",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Bristol City",
-      "away": "West Ham United",
+      "league": "esp2",
+      "fixture_id": "401883077",
+      "kickoff": "2027-01-02T08:00:00-05:00",
+      "time": "08:00",
+      "home": "Eibar",
+      "away": "Real Sociedad II",
       "status": "rejected",
       "score": null,
       "odds": [
@@ -329,72 +310,271 @@
       "alerts": ""
     },
     {
-      "league": "eng2",
-      "fixture_id": "401879662",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Derby County",
-      "away": "Blackburn Rovers",
-      "status": "rejected",
-      "score": 3,
+      "league": "esp2",
+      "fixture_id": "401883075",
+      "kickoff": "2027-01-02T10:15:00-05:00",
+      "time": "10:15",
+      "home": "Girona",
+      "away": "CD Sabadell",
+      "status": "candidate",
+      "score": 5,
       "odds": [
         [
           "DraftKings",
-          3.35
+          3.4
+        ]
+      ],
+      "criteria": [
+        [
+          true,
+          "Zona media (6-15)",
+          "7° y 13°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "31 vs 25"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "2/10 = 20%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "5/10 = 50%"
+        ],
+        [
+          true,
+          "Promedio de goles ≤ 2.5",
+          "2.68 y 1.79 (prom. 2.24)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 7 y 0 goles"
+        ],
+        [
+          true,
+          "Sin presión extrema",
+          "7° y 13°"
+        ]
+      ],
+      "note": "Girona 7° (31 pts) y CD Sabadell 13° (25 pts). Empates 20% casa / 50% fuera. Goles 2.24. H2H sin dato.",
+      "alerts": "No cumple: Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "esp2",
+      "fixture_id": "401882284",
+      "kickoff": "2027-01-02T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Real Valladolid",
+      "away": "Burgos",
+      "status": "rejected",
+      "score": 1,
+      "odds": [
+        [
+          "DraftKings",
+          3.6
         ]
       ],
       "criteria": [
         [
           false,
           "Zona media (6-15)",
-          "21° y 14°"
+          "9° y 3°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "28 vs 33"
         ],
         [
           false,
-          "Diferencia de puntos ≤ 5",
-          "21 vs 32"
-        ],
-        [
-          true,
           "Empates del local en casa ≥ 25%",
-          "5/12 = 42%"
+          "0/9 = 0%"
         ],
         [
-          true,
+          false,
           "Empates del visitante fuera ≥ 25%",
-          "4/12 = 33%"
+          "1/8 = 12%"
         ],
         [
           false,
           "Promedio de goles ≤ 2.5",
-          "2.62 y 2.83 (prom. 2.73)"
+          "3.05 y 2.79 (prom. 2.92)"
         ],
         [
-          false,
+          null,
           "H2H: ≥ 2 empates últimos 5",
-          "0 empates en 5"
+          "sin dato"
         ],
         [
           false,
           "Sin goleador en forma (≥ 8 goles)",
-          "máx. 5 y 12 goles"
+          "máx. 10 y 5 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "9° y 3° · título"
+        ]
+      ],
+      "note": "Cuota 3.60 fuera de 2.60–3.40. Score 1/8. Real Valladolid 9° (28 pts) y Burgos 3° (33 pts). Empates 0% casa / 12% fuera. Goles 2.92. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "esp2",
+      "fixture_id": "401883074",
+      "kickoff": "2027-01-02T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Granada",
+      "away": "Almería",
+      "status": "rejected",
+      "score": 0,
+      "odds": [
+        [
+          "DraftKings",
+          3.25
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "6° y 2°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "32 vs 39"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "2/9 = 22%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/9 = 11%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.32 y 2.89 (prom. 2.61)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "0 empates en 4"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 6 y 9 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "6° y 2° · título"
+        ]
+      ],
+      "note": "No alcanza 5/8 (0/8). Granada 6° (32 pts) y Almería 2° (39 pts). Empates 22% casa / 11% fuera. Goles 2.61. H2H 0/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles), Sin presión extrema."
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401875014",
+      "kickoff": "2027-01-02T09:00:00-05:00",
+      "time": "09:00",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "status": "rejected",
+      "score": null,
+      "odds": [
+        [
+          "DraftKings",
+          3.7
+        ]
+      ],
+      "criteria": [],
+      "note": "Cuota 3.70 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "ita",
+      "fixture_id": "401875042",
+      "kickoff": "2027-01-02T09:00:00-05:00",
+      "time": "09:00",
+      "home": "Torino",
+      "away": "Venezia",
+      "status": "rejected",
+      "score": 1,
+      "odds": [
+        [
+          "DraftKings",
+          3.2
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "11° y 19°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "19 vs 11"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/8 = 12%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "1/7 = 14%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.94 y 2.44 (prom. 2.69)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
         ],
         [
           true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 6 y 3 goles"
+        ],
+        [
+          false,
           "Sin presión extrema",
-          "21° y 14°"
+          "11° y 19° · descenso"
         ]
       ],
-      "note": "No alcanza 5/8 (3/8). Derby County 21° (21 pts) y Blackburn Rovers 14° (32 pts). Empates 42% casa / 33% fuera. Goles 2.73. H2H 0/5.",
-      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles)."
+      "note": "No alcanza 5/8 (1/8). Torino 11° (19 pts) y Venezia 19° (11 pts). Empates 12% casa / 14% fuera. Goles 2.69. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5."
     },
     {
-      "league": "eng2",
-      "fixture_id": "401879661",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Middlesbrough",
-      "away": "Preston North End",
+      "league": "ita",
+      "fixture_id": "401875076",
+      "kickoff": "2027-01-02T12:00:00-05:00",
+      "time": "12:00",
+      "home": "AS Roma",
+      "away": "Frosinone",
       "status": "rejected",
       "score": null,
       "odds": [
@@ -408,12 +588,72 @@
       "alerts": ""
     },
     {
-      "league": "eng2",
-      "fixture_id": "401879659",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Norwich City",
-      "away": "Lincoln City",
+      "league": "ita",
+      "fixture_id": "401874986",
+      "kickoff": "2027-01-02T14:45:00-05:00",
+      "time": "14:45",
+      "home": "Monza",
+      "away": "AC Milan",
+      "status": "rejected",
+      "score": 1,
+      "odds": [
+        [
+          "DraftKings",
+          3.45
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "12° y 3°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "19 vs 35"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "0/7 = 0%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "4/8 = 50%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.56 y 3.00 (prom. 3.28)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 13 y 7 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "12° y 3° · título"
+        ]
+      ],
+      "note": "Cuota 3.45 fuera de 2.60–3.40. Score 1/8. Monza 12° (19 pts) y AC Milan 3° (35 pts). Empates 0% casa / 50% fuera. Goles 3.28. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles), Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5."
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882750",
+      "kickoff": "2027-01-02T08:00:00-05:00",
+      "time": "08:00",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
       "status": "rejected",
       "score": null,
       "odds": [
@@ -427,12 +667,72 @@
       "alerts": ""
     },
     {
-      "league": "eng2",
-      "fixture_id": "401879658",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Southampton",
-      "away": "Cardiff City",
+      "league": "esp",
+      "fixture_id": "401882753",
+      "kickoff": "2027-01-02T10:15:00-05:00",
+      "time": "10:15",
+      "home": "Levante",
+      "away": "Valencia",
+      "status": "rejected",
+      "score": 4,
+      "odds": [
+        [
+          "DraftKings",
+          3.2
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "18° y 15°"
+        ],
+        [
+          true,
+          "Diferencia de puntos ≤ 5",
+          "13 vs 17"
+        ],
+        [
+          true,
+          "Empates del local en casa ≥ 25%",
+          "3/8 = 38%"
+        ],
+        [
+          true,
+          "Empates del visitante fuera ≥ 25%",
+          "2/8 = 25%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "3.12 y 2.35 (prom. 2.74)"
+        ],
+        [
+          null,
+          "H2H: ≥ 2 empates últimos 5",
+          "sin dato"
+        ],
+        [
+          true,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 5 y 3 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "18° y 15° · descenso"
+        ]
+      ],
+      "note": "No alcanza 5/8 (4/8). Levante 18° (13 pts) y Valencia 15° (17 pts). Empates 38% casa / 25% fuera. Goles 2.74. H2H sin dato.",
+      "alerts": "No cumple: Zona media (6-15), Promedio de goles ≤ 2.5, Sin presión extrema. Sin verificar: H2H: ≥ 2 empates últimos 5. Ajuste potencial -2: local en zona de descenso; revisar simetría."
+    },
+    {
+      "league": "esp",
+      "fixture_id": "401882748",
+      "kickoff": "2027-01-02T12:30:00-05:00",
+      "time": "12:30",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
       "status": "rejected",
       "score": null,
       "odds": [
@@ -446,31 +746,91 @@
       "alerts": ""
     },
     {
-      "league": "eng2",
-      "fixture_id": "401879657",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Swansea City",
-      "away": "Charlton Athletic",
+      "league": "esp",
+      "fixture_id": "401882754",
+      "kickoff": "2027-01-02T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Espanyol",
+      "away": "Barcelona",
       "status": "rejected",
       "score": null,
       "odds": [
         [
           "DraftKings",
-          4.2
+          8.0
         ]
       ],
       "criteria": [],
-      "note": "Cuota 4.20 fuera de 2.60–3.40; no se analiza.",
+      "note": "Cuota 8.00 fuera de 2.60–3.40; no se analiza.",
       "alerts": ""
     },
     {
-      "league": "eng2",
-      "fixture_id": "401880562",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Watford",
-      "away": "Queens Park Rangers",
+      "league": "fra",
+      "fixture_id": "401876367",
+      "kickoff": "2027-01-02T11:00:00-05:00",
+      "time": "11:00",
+      "home": "Brest",
+      "away": "Marseille",
+      "status": "rejected",
+      "score": 0,
+      "odds": [
+        [
+          "DraftKings",
+          3.6
+        ]
+      ],
+      "criteria": [
+        [
+          false,
+          "Zona media (6-15)",
+          "9° y 2°"
+        ],
+        [
+          false,
+          "Diferencia de puntos ≤ 5",
+          "21 vs 27"
+        ],
+        [
+          false,
+          "Empates del local en casa ≥ 25%",
+          "1/7 = 14%"
+        ],
+        [
+          false,
+          "Empates del visitante fuera ≥ 25%",
+          "0/7 = 0%"
+        ],
+        [
+          false,
+          "Promedio de goles ≤ 2.5",
+          "2.86 y 3.36 (prom. 3.11)"
+        ],
+        [
+          false,
+          "H2H: ≥ 2 empates últimos 5",
+          "0 empates en 4"
+        ],
+        [
+          false,
+          "Sin goleador en forma (≥ 8 goles)",
+          "máx. 6 y 11 goles"
+        ],
+        [
+          false,
+          "Sin presión extrema",
+          "9° y 2° · título"
+        ]
+      ],
+      "note": "Cuota 3.60 fuera de 2.60–3.40. Score 0/8. Brest 9° (21 pts) y Marseille 2° (27 pts). Empates 14% casa / 0% fuera. Goles 3.11. H2H 0/4.",
+      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Empates del local en casa ≥ 25%, Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin goleador en forma (≥ 8 goles), Sin presión extrema."
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876363",
+      "kickoff": "2027-01-02T15:00:00-05:00",
+      "time": "15:00",
+      "home": "AS Monaco",
+      "away": "Nice",
       "status": "rejected",
       "score": 4,
       "odds": [
@@ -483,226 +843,103 @@
         [
           false,
           "Zona media (6-15)",
-          "19° y 12°"
+          "5° y 11°"
         ],
         [
-          false,
+          true,
           "Diferencia de puntos ≤ 5",
-          "22 vs 34"
+          "23 vs 20"
         ],
         [
           true,
           "Empates del local en casa ≥ 25%",
-          "3/12 = 25%"
+          "3/6 = 50%"
         ],
         [
-          true,
+          false,
           "Empates del visitante fuera ≥ 25%",
-          "5/12 = 42%"
+          "0/6 = 0%"
         ],
         [
           false,
           "Promedio de goles ≤ 2.5",
-          "2.83 y 2.62 (prom. 2.73)"
-        ],
-        [
-          false,
-          "H2H: ≥ 2 empates últimos 5",
-          "1 empates en 5"
+          "2.79 y 2.93 (prom. 2.86)"
         ],
         [
           true,
+          "H2H: ≥ 2 empates últimos 5",
+          "2 empates en 4"
+        ],
+        [
+          false,
           "Sin goleador en forma (≥ 8 goles)",
-          "máx. 6 y 5 goles"
+          "máx. 4 y 9 goles"
         ],
         [
           true,
           "Sin presión extrema",
-          "19° y 12°"
+          "5° y 11°"
         ]
       ],
-      "note": "Cuota 3.60 fuera de 2.60–3.40. Score 4/8. Watford 19° (22 pts) y Queens Park Rangers 12° (34 pts). Empates 25% casa / 42% fuera. Goles 2.73. H2H 1/5.",
-      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5."
+      "note": "Cuota 3.60 fuera de 2.60–3.40. Score 4/8. AS Monaco 5° (23 pts) y Nice 11° (20 pts). Empates 50% casa / 0% fuera. Goles 2.86. H2H 2/4.",
+      "alerts": "No cumple: Zona media (6-15), Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin goleador en forma (≥ 8 goles)."
     },
     {
-      "league": "eng2",
-      "fixture_id": "401880563",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "West Bromwich Albion",
-      "away": "Stoke City",
+      "league": "fra",
+      "fixture_id": "401876364",
+      "kickoff": "2027-01-02T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
       "status": "rejected",
-      "score": 4,
+      "score": null,
       "odds": [
         [
           "DraftKings",
-          3.35
+          3.85
         ]
       ],
-      "criteria": [
-        [
-          false,
-          "Zona media (6-15)",
-          "4° y 2°"
-        ],
-        [
-          true,
-          "Diferencia de puntos ≤ 5",
-          "43 vs 45"
-        ],
-        [
-          true,
-          "Empates del local en casa ≥ 25%",
-          "4/12 = 33%"
-        ],
-        [
-          false,
-          "Empates del visitante fuera ≥ 25%",
-          "2/12 = 17%"
-        ],
-        [
-          false,
-          "Promedio de goles ≤ 2.5",
-          "2.50 y 2.62 (prom. 2.56)"
-        ],
-        [
-          true,
-          "H2H: ≥ 2 empates últimos 5",
-          "2 empates en 5"
-        ],
-        [
-          true,
-          "Sin goleador en forma (≥ 8 goles)",
-          "máx. 7 y 5 goles"
-        ],
-        [
-          false,
-          "Sin presión extrema",
-          "4° y 2° · título"
-        ]
-      ],
-      "note": "No alcanza 5/8 (4/8). West Bromwich Albion 4° (43 pts) y Stoke City 2° (45 pts). Empates 33% casa / 17% fuera. Goles 2.56. H2H 2/5.",
-      "alerts": "No cumple: Zona media (6-15), Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5, Sin presión extrema."
+      "criteria": [],
+      "note": "Cuota 3.85 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
     },
     {
-      "league": "eng2",
-      "fixture_id": "401880564",
-      "kickoff": "2027-01-01T10:00:00-05:00",
-      "time": "10:00",
-      "home": "Wrexham",
-      "away": "Bolton Wanderers",
-      "status": "candidate",
-      "score": 5,
-      "odds": [
-        [
-          "DraftKings",
-          3.4
-        ]
-      ],
-      "criteria": [
-        [
-          true,
-          "Zona media (6-15)",
-          "11° y 13°"
-        ],
-        [
-          true,
-          "Diferencia de puntos ≤ 5",
-          "35 vs 33"
-        ],
-        [
-          true,
-          "Empates del local en casa ≥ 25%",
-          "3/12 = 25%"
-        ],
-        [
-          false,
-          "Empates del visitante fuera ≥ 25%",
-          "2/12 = 17%"
-        ],
-        [
-          false,
-          "Promedio de goles ≤ 2.5",
-          "2.25 y 3.42 (prom. 2.83)"
-        ],
-        [
-          null,
-          "H2H: ≥ 2 empates últimos 5",
-          "sin dato"
-        ],
-        [
-          true,
-          "Sin goleador en forma (≥ 8 goles)",
-          "máx. 6 y 7 goles"
-        ],
-        [
-          true,
-          "Sin presión extrema",
-          "11° y 13°"
-        ]
-      ],
-      "note": "Wrexham 11° (35 pts) y Bolton Wanderers 13° (33 pts). Empates 25% casa / 17% fuera. Goles 2.83. H2H sin dato.",
-      "alerts": "No cumple: Empates del visitante fuera ≥ 25%, Promedio de goles ≤ 2.5. Sin verificar: H2H: ≥ 2 empates últimos 5."
-    },
-    {
-      "league": "eng2",
-      "fixture_id": "401879663",
-      "kickoff": "2027-01-01T12:30:00-05:00",
-      "time": "12:30",
-      "home": "Burnley",
-      "away": "Sheffield United",
+      "league": "fra",
+      "fixture_id": "401876361",
+      "kickoff": "2027-01-02T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Toulouse",
+      "away": "Angers",
       "status": "rejected",
-      "score": 3,
+      "score": null,
       "odds": [
         [
           "DraftKings",
-          3.35
+          4.6
         ]
       ],
-      "criteria": [
+      "criteria": [],
+      "note": "Cuota 4.60 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
+    },
+    {
+      "league": "fra",
+      "fixture_id": "401876360",
+      "kickoff": "2027-01-02T15:00:00-05:00",
+      "time": "15:00",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "status": "rejected",
+      "score": null,
+      "odds": [
         [
-          false,
-          "Zona media (6-15)",
-          "22° y 9°"
-        ],
-        [
-          false,
-          "Diferencia de puntos ≤ 5",
-          "20 vs 36"
-        ],
-        [
-          true,
-          "Empates del local en casa ≥ 25%",
-          "8/12 = 67%"
-        ],
-        [
-          true,
-          "Empates del visitante fuera ≥ 25%",
-          "5/12 = 42%"
-        ],
-        [
-          false,
-          "Promedio de goles ≤ 2.5",
-          "3.21 y 2.67 (prom. 2.94)"
-        ],
-        [
-          false,
-          "H2H: ≥ 2 empates últimos 5",
-          "0 empates en 3"
-        ],
-        [
-          true,
-          "Sin goleador en forma (≥ 8 goles)",
-          "máx. 6 y 7 goles"
-        ],
-        [
-          false,
-          "Sin presión extrema",
-          "22° y 9° · descenso"
+          "DraftKings",
+          3.9
         ]
       ],
-      "note": "No alcanza 5/8 (3/8). Burnley 22° (20 pts) y Sheffield United 9° (36 pts). Empates 67% casa / 42% fuera. Goles 2.94. H2H 0/3.",
-      "alerts": "No cumple: Zona media (6-15), Diferencia de puntos ≤ 5, Promedio de goles ≤ 2.5, H2H: ≥ 2 empates últimos 5, Sin presión extrema. Ajuste potencial -2: local en zona de descenso; revisar simetría."
+      "criteria": [],
+      "note": "Cuota 3.90 fuera de 2.60–3.40; no se analiza.",
+      "alerts": ""
     }
   ],
   "warnings": []
